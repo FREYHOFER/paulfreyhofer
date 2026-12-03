@@ -7,8 +7,8 @@ const translations = {
     navContact: "Kontakt",
     languageLabel: "Sprache",
     themeLabel: "Farbschema wechseln",
-    heroOverline: "Software Engineering · Automation · Digitale Produkte",
-    heroText: "Ich entwickle Webanwendungen, Automatisierungen und digitale Werkzeuge - von digitalen Arbeitsabläufen bis zum TikTok Shop im Familienunternehmen Schnelsener Büchereck.",
+    heroOverline: "KI-Workflows · Marketing · Hamburg",
+    heroText: "Ich bin Paul. Ich helfe kleinen Betrieben, KI sinnvoll einzusetzen, Büroabläufe zu vereinfachen und ihr Marketing voranzubringen. Persönlich, praktisch und mit einem überschaubaren ersten Projekt.",
     viewProjects: "Projekte ansehen",
     downloadCv: "Lebenslauf als PDF",
     profileLabel: "Profil",
@@ -63,12 +63,31 @@ const translations = {
     native: "Muttersprache",
     secondNative: "Zweite Muttersprache",
     contactLabel: "Kontakt",
-    contactHeading: "Schreib mir einfach.",
+    contactHeading: "Was kostet dich gerade unnötig Zeit?",
     copyEmail: "E-Mail kopieren",
     footerCv: "Lebenslauf PDF ↓",
     copied: "E-Mail-Adresse kopiert.",
-    title: "Paul Freyhofer - Portfolio & Lebenslauf",
-    description: "Paul Freyhofer entwickelt Webanwendungen, Automatisierungen und digitale Werkzeuge für Unternehmen."
+    title: "Paul Freyhofer | KI-Workflows & Marketing in Hamburg",
+    description: "KI-Workflows, praktische Digitalisierung und Marketing für kleine Betriebe in Hamburg. Persönliche Unterstützung von Paul Freyhofer.",
+    navServices: "Leistungen",
+    heroHeading: "Weniger Zettel.<br>Mehr Zeit fürs Geschäft.",
+    primaryCta: "Projekt besprechen",
+    secondaryCta: "Leistungen entdecken",
+    servicesLabel: "Leistungen",
+    servicesHeading: "Was würde deinen Alltag leichter machen?",
+    servicesIntro: "Für Läden, Gastronomie und kleine Dienstleistungsbetriebe in Hamburg und Umgebung. Wir starten bei einer konkreten Aufgabe und wählen die passenden Werkzeuge dafür.",
+    workflowTitle: "KI-Workflows einrichten",
+    workflowText: "Wiederkehrende Aufgaben vereinfachen: Anfragen vorsortieren, Informationen zusammenfassen oder Antwortentwürfe vorbereiten.",
+    workflowDeliverable: "Einrichtung, Test mit Beispieldaten und eine verständliche Übergabe. Du behältst die Freigabe.",
+    marketingTitle: "Marketing beraten & umsetzen",
+    marketingText: "Ein klareres Angebot, ein sinnvoller Contentplan oder eine lokale Kampagne: Wir schauen, was zu deinem Betrieb und deinen Möglichkeiten passt.",
+    marketingDeliverable: "Konkrete nächste Schritte und Unterstützung bei Texten, Social Media oder Werbemitteln.",
+    digitalTitle: "Digitale Abläufe aufräumen",
+    digitalText: "Informationen aus E-Mails, Formularen und Tabellen zusammenbringen und wiederkehrende Büroarbeit übersichtlicher machen.",
+    digitalDeliverable: "Ein klar vereinbarter Ablauf mit vorhandenen Werkzeugen, soweit sie dafür geeignet sind.",
+    processHeading: "Erst verstehen. Dann klein anfangen.",
+    processText: "Du erzählst mir, wo es hakt. Wir wählen eine Aufgabe aus und vereinbaren Umfang, Preis und mögliche laufende Kosten vor dem Start. Nach einem gemeinsamen Test entscheidest du, wie es weitergeht.",
+    contactPrompt: "Schreib mir kurz, was du machst und wobei du Unterstützung suchst. Ein paar Sätze reichen."
   },
   en: {
     skip: "Skip to content",
@@ -78,8 +97,8 @@ const translations = {
     navContact: "Contact",
     languageLabel: "Language",
     themeLabel: "Change color scheme",
-    heroOverline: "Software Engineering · Automation · Digital Products",
-    heroText: "I build web applications, automations and digital tools - from digital workflows to the TikTok Shop at the family-run Schnelsener Büchereck bookstore.",
+    heroOverline: "AI workflows · Marketing · Hamburg",
+    heroText: "I'm Paul. I help small businesses put AI to practical use, simplify office tasks and improve their marketing. Personal support, starting with one manageable project.",
     viewProjects: "View projects",
     downloadCv: "CV as PDF",
     profileLabel: "Profile",
@@ -134,12 +153,31 @@ const translations = {
     native: "Native",
     secondNative: "Second native language",
     contactLabel: "Contact",
-    contactHeading: "Send me a message.",
+    contactHeading: "What's taking up too much of your time?",
     copyEmail: "Copy email",
     footerCv: "CV PDF ↓",
     copied: "Email address copied.",
-    title: "Paul Freyhofer - Portfolio & CV",
-    description: "Paul Freyhofer builds web applications, automations and digital tools for businesses."
+    title: "Paul Freyhofer | AI workflows & marketing in Hamburg",
+    description: "AI workflows, practical digitalisation and marketing for small businesses in Hamburg. Personal support from Paul Freyhofer.",
+    navServices: "Services",
+    heroHeading: "Less paperwork.<br>More time for your business.",
+    primaryCta: "Discuss a project",
+    secondaryCta: "Explore services",
+    servicesLabel: "Services",
+    servicesHeading: "What would make your day easier?",
+    servicesIntro: "For shops, hospitality and small service businesses in Hamburg and nearby. We start with a specific task and choose tools that fit.",
+    workflowTitle: "Set up AI workflows",
+    workflowText: "Simplify recurring tasks: sort enquiries, summarise information or prepare draft replies.",
+    workflowDeliverable: "Setup, a test with sample data and a clear handover. You stay in charge of approvals.",
+    marketingTitle: "Marketing advice & implementation",
+    marketingText: "A clearer offer, a practical content plan or a local campaign: we find what fits your business and resources.",
+    marketingDeliverable: "Concrete next steps and support with copy, social media or promotional materials.",
+    digitalTitle: "Organise digital processes",
+    digitalText: "Bring information from email, forms and spreadsheets together and make recurring office work easier to manage.",
+    digitalDeliverable: "One agreed process, using existing tools where suitable.",
+    processHeading: "Understand first. Start small.",
+    processText: "Tell me what's getting in the way. We choose one task and agree on scope, price and any ongoing costs before starting. After a shared test, you decide what comes next.",
+    contactPrompt: "Tell me what you do and where you need support. A few sentences are enough."
   },
   fr: {
     skip: "Aller au contenu",
@@ -149,8 +187,8 @@ const translations = {
     navContact: "Contact",
     languageLabel: "Langue",
     themeLabel: "Changer le thème",
-    heroOverline: "Génie logiciel · Automatisation · Produits numériques",
-    heroText: "Je conçois des applications web, des automatisations et des outils numériques - des processus de travail numériques au TikTok Shop de la librairie familiale Schnelsener Büchereck.",
+    heroOverline: "Workflows IA · Marketing · Hambourg",
+    heroText: "Moi, c'est Paul. J'aide les petites entreprises à utiliser l'IA concrètement, simplifier leurs tâches administratives et développer leur marketing. Un accompagnement personnel, en commençant par un projet limité.",
     viewProjects: "Voir les projets",
     downloadCv: "CV au format PDF",
     profileLabel: "Profil",
@@ -205,12 +243,31 @@ const translations = {
     native: "Langue maternelle",
     secondNative: "Deuxième langue maternelle",
     contactLabel: "Contact",
-    contactHeading: "Écrivez-moi.",
+    contactHeading: "Qu'est-ce qui vous prend trop de temps ?",
     copyEmail: "Copier l'e-mail",
     footerCv: "CV PDF ↓",
     copied: "Adresse e-mail copiée.",
-    title: "Paul Freyhofer - Portfolio & CV",
-    description: "Paul Freyhofer conçoit des applications web, des automatisations et des outils numériques pour les entreprises."
+    title: "Paul Freyhofer | Workflows IA et marketing à Hambourg",
+    description: "Workflows IA, numérisation pratique et marketing pour les petites entreprises à Hambourg. Un accompagnement personnel par Paul Freyhofer.",
+    navServices: "Services",
+    heroHeading: "Moins de paperasse.<br>Plus de temps pour votre activité.",
+    primaryCta: "Parler d'un projet",
+    secondaryCta: "Découvrir les services",
+    servicesLabel: "Services",
+    servicesHeading: "Qu'est-ce qui faciliterait votre quotidien ?",
+    servicesIntro: "Pour les commerces, restaurants et petites entreprises de services à Hambourg et alentour. Nous partons d'une tâche précise pour choisir les outils adaptés.",
+    workflowTitle: "Configurer des workflows IA",
+    workflowText: "Simplifier les tâches récurrentes : trier les demandes, résumer des informations ou préparer des brouillons de réponses.",
+    workflowDeliverable: "Configuration, test avec des données d'exemple et explications claires. Vous gardez la validation.",
+    marketingTitle: "Conseil et réalisation marketing",
+    marketingText: "Une offre plus claire, un calendrier de contenus ou une campagne locale : nous cherchons ce qui correspond à votre activité et à vos moyens.",
+    marketingDeliverable: "Des étapes concrètes et une aide pour les textes, les réseaux sociaux ou les supports promotionnels.",
+    digitalTitle: "Organiser les processus numériques",
+    digitalText: "Rassembler les informations des e-mails, formulaires et tableaux pour mieux organiser les tâches administratives récurrentes.",
+    digitalDeliverable: "Un processus défini ensemble, avec vos outils existants lorsqu'ils conviennent.",
+    processHeading: "Comprendre d'abord. Commencer petit.",
+    processText: "Expliquez-moi ce qui bloque. Nous choisissons une tâche et fixons le périmètre, le prix et les éventuels frais récurrents avant de commencer. Après un test commun, vous décidez de la suite.",
+    contactPrompt: "Décrivez votre activité et le soutien recherché. Quelques phrases suffisent."
   },
   es: {
     skip: "Ir al contenido",
@@ -220,8 +277,8 @@ const translations = {
     navContact: "Contacto",
     languageLabel: "Idioma",
     themeLabel: "Cambiar tema de color",
-    heroOverline: "Ingeniería de software · Automatización · Productos digitales",
-    heroText: "Desarrollo aplicaciones web, automatizaciones y herramientas digitales - desde procesos de trabajo digitales hasta el TikTok Shop de la librería familiar Schnelsener Büchereck.",
+    heroOverline: "Flujos de IA · Marketing · Hamburgo",
+    heroText: "Soy Paul. Ayudo a pequeños negocios a usar la IA de forma práctica, simplificar tareas de oficina y mejorar su marketing. Un trato personal, empezando por un proyecto manejable.",
     viewProjects: "Ver proyectos",
     downloadCv: "CV en PDF",
     profileLabel: "Perfil",
@@ -276,12 +333,31 @@ const translations = {
     native: "Lengua materna",
     secondNative: "Segunda lengua materna",
     contactLabel: "Contacto",
-    contactHeading: "Escríbeme.",
+    contactHeading: "¿Qué te está quitando demasiado tiempo?",
     copyEmail: "Copiar e-mail",
     footerCv: "CV PDF ↓",
     copied: "Dirección de e-mail copiada.",
-    title: "Paul Freyhofer - Portfolio y CV",
-    description: "Paul Freyhofer desarrolla aplicaciones web, automatizaciones y herramientas digitales para empresas."
+    title: "Paul Freyhofer | Flujos de IA y marketing en Hamburgo",
+    description: "Flujos de IA, digitalización práctica y marketing para pequeños negocios en Hamburgo. Apoyo personal de Paul Freyhofer.",
+    navServices: "Servicios",
+    heroHeading: "Menos papeleo.<br>Más tiempo para tu negocio.",
+    primaryCta: "Hablar de un proyecto",
+    secondaryCta: "Ver servicios",
+    servicesLabel: "Servicios",
+    servicesHeading: "¿Qué haría tu día a día más fácil?",
+    servicesIntro: "Para tiendas, hostelería y pequeños negocios de servicios en Hamburgo y alrededores. Empezamos por una tarea concreta y elegimos las herramientas adecuadas.",
+    workflowTitle: "Configurar flujos de IA",
+    workflowText: "Simplificar tareas repetitivas: clasificar consultas, resumir información o preparar borradores de respuestas.",
+    workflowDeliverable: "Configuración, prueba con datos de ejemplo y explicación clara. Tú mantienes la aprobación.",
+    marketingTitle: "Asesoría y ejecución de marketing",
+    marketingText: "Una oferta más clara, un plan de contenidos o una campaña local: buscamos lo que encaja con tu negocio y tus recursos.",
+    marketingDeliverable: "Próximos pasos concretos y apoyo con textos, redes sociales o materiales promocionales.",
+    digitalTitle: "Ordenar procesos digitales",
+    digitalText: "Reunir información de correos, formularios y hojas de cálculo para organizar mejor el trabajo administrativo.",
+    digitalDeliverable: "Un proceso acordado, utilizando las herramientas existentes cuando sean adecuadas.",
+    processHeading: "Primero entender. Empezar por algo pequeño.",
+    processText: "Cuéntame dónde está el problema. Elegimos una tarea y acordamos el alcance, el precio y los posibles gastos recurrentes antes de empezar. Después de una prueba conjunta, decides cómo seguir.",
+    contactPrompt: "Cuéntame qué haces y en qué necesitas apoyo. Bastan unas frases."
   }
 };
 
@@ -319,6 +395,17 @@ function setLanguage(lang) {
     const value = copy[element.dataset.i18n];
     if (value !== undefined) element.textContent = value;
   });
+  document.querySelectorAll("[data-i18n-lines]").forEach((element) => {
+    const value = copy[element.dataset.i18nLines];
+    if (!value) return;
+    element.replaceChildren();
+    value.split("<br>").forEach((line, index) => {
+      if (index) element.append(document.createElement("br"));
+      element.append(document.createTextNode(line));
+    });
+  });
+  document.querySelectorAll('meta[property="og:title"]').forEach(el => el.setAttribute("content", copy.title));
+  document.querySelectorAll('meta[property="og:description"]').forEach(el => el.setAttribute("content", copy.description));
   document.querySelectorAll(".cv-download").forEach((link) => {
     link.href = pdfs[language];
   });
