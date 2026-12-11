@@ -386,8 +386,38 @@ const pdfs = {
   es: "paul-freyhofer-cv-es.pdf"
 };
 
+// A visitor reviews the draft in their own mail app before sending.
+const enquiries = {
+  de: ["Anfrage vorbereiten", "Hallo Paul,", "Mein Betrieb", "Diese Aufgabe wiederholt sich", "Diese Menschen möchte ich erreichen", "Hier gehen Informationen verloren", "Mein Ziel", "Bitte manuell kopieren"],
+  en: ["Draft an enquiry", "Hi Paul,", "My business", "A task I repeat", "The people I want to reach", "Where information gets lost", "My goal", "Please copy manually"],
+  fr: ["Préparer un message", "Bonjour Paul,", "Mon activité", "La tâche que je répète", "Le public que je souhaite toucher", "Où les informations se perdent", "Mon objectif", "Veuillez copier manuellement"],
+  es: ["Preparar consulta", "Hola Paul,", "Mi negocio", "La tarea que repito", "A quién quiero llegar", "Dónde se pierde información", "Mi objetivo", "Copia la dirección manualmente"]
+};
+
+function updateEnquiries(lang) {
+  const words = enquiries[lang];
+  ["workflowTitle", "marketingTitle", "digitalTitle"].forEach((key, index) => {
+    const card = document.querySelector('.service-card [data-i18n="' + key + '"]')?.closest(".service-card");
+    if (!card) return;
+    let link = card.querySelector(".enquiry");
+    if (!link) {
+      link = document.createElement("a");
+      link.className = "enquiry";
+      link.style.cssText = "display:inline-block;padding:.75rem 0;text-decoration:underline;text-underline-offset:.25em;font-weight:600";
+      card.appendChild(link);
+    }
+    const topic = translations[lang][key];
+    const fields = [words[2], words[3 + index], words[6]].map(label => label + ": ");
+    const body = [words[1], "", ...fields].join("\r\n");
+    link.href = "mailto:paul@freyhofer.de?subject=" + encodeURIComponent(topic) + "&body=" + encodeURIComponent(body);
+    link.textContent = words[0] + " ↗";
+    link.setAttribute("aria-label", words[0] + " · " + topic);
+  });
+}
+
 function setLanguage(lang) {
-  language = translations[lang] ? lang : "de";
+  language = Object.hasOwn(translations, lang) ? lang : "de";
+  updateEnquiries(language);
   const copy = translations[language];
   root.lang = language;
   languageSelect.value = language;
@@ -426,17 +456,19 @@ languageSelect.addEventListener("change", (event) => setLanguage(event.target.va
 themeToggle.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark"));
 
 document.getElementById("copyEmail").addEventListener("click", async () => {
+  let copied = false;
   try {
     await navigator.clipboard.writeText("paul@freyhofer.de");
+    copied = true;
   } catch {
     const fallback = document.createElement("textarea");
     fallback.value = "paul@freyhofer.de";
     document.body.appendChild(fallback);
     fallback.select();
-    document.execCommand("copy");
-    fallback.remove();
+    try { copied = document.execCommand("copy"); } catch { /* Clipboard denied. */ }
+    finally { fallback.remove(); }
   }
-  toast.textContent = translations[language].copied;
+  toast.textContent = copied ? translations[language].copied : enquiries[language][7] + " · paul@freyhofer.de";
   toast.classList.add("visible");
   setTimeout(() => toast.classList.remove("visible"), 1800);
 });
